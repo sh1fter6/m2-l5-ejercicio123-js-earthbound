@@ -1,0 +1,4 @@
+/* Estilos mínimos complementarios a Bootstrap para el color de fondo exacto */
+body {
+    background-color: lightblue !important;
+}
